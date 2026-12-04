@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Laboratoire VLAN, trunk et VTP sur trois commutateurs</title>
+  <desc id="desc">SW-SERVER propage les VLAN 10 ADMIN, 20 RA et 30 RH vers deux clients VTP. Des PC des VLAN 10, 20 et 30 sont répartis sur les switches clients.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#071426"/>
+      <stop offset="1" stop-color="#101c38"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#162843"/>
+      <stop offset="1" stop-color="#0d1b30"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <circle cx="1020" cy="88" r="220" fill="#087bd8" opacity=".11"/>
+  <text x="56" y="58" fill="#38bdf8" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">LAB CCNA 01 · COMMUTATION L2</text>
+  <text x="56" y="108" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="34" font-weight="700">VLAN · Trunk · VTP</text>
+  <text x="1144" y="105" fill="#94a3b8" font-family="Arial,sans-serif" font-size="15" text-anchor="end">Domaine VTP : lab</text>
+
+  <g stroke="#38bdf8" stroke-width="4" fill="none">
+    <path d="M370 260 H445"/>
+    <path d="M755 260 H830"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="370" cy="260" r="6"/>
+    <circle cx="445" cy="260" r="6"/>
+    <circle cx="755" cy="260" r="6"/>
+    <circle cx="830" cy="260" r="6"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="352" y="216" width="112" height="28" rx="14" fill="#082e49"/>
+    <text x="408" y="235" fill="#7dd3fc">TRUNK · 10/20/30</text>
+    <rect x="736" y="216" width="112" height="28" rx="14" fill="#082e49"/>
+    <text x="792" y="235" fill="#7dd3fc">TRUNK · 10/20/30</text>
+  </g>
+
+  <g font-family="Arial,sans-serif">
+    <g>
+      <rect x="64" y="170" width="306" height="174" rx="18" fill="url(#panel)" stroke="#31506f" stroke-width="2"/>
+      <path d="M132 214h170M132 226h170" stroke="#38bdf8" stroke-width="3"/>
+      <g fill="#7dd3fc">
+        <circle cx="150" cy="220" r="4"/><circle cx="170" cy="220" r="4"/><circle cx="190" cy="220" r="4"/>
+        <circle cx="244" cy="220" r="4"/><circle cx="264" cy="220" r="4"/><circle cx="284" cy="220" r="4"/>
+      </g>
+      <text x="217" y="274" fill="#f1f5f9" font-size="22" font-weight="700" text-anchor="middle">SW-CLIENT1</text>
+      <text x="217" y="307" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">VTP CLIENT</text>
+      <text x="217" y="330" fill="#94a3b8" font-size="13" text-anchor="middle">Fa0/24 · trunk</text>
+    </g>
+    <g>
+      <rect x="445" y="150" width="310" height="194" rx="18" fill="url(#panel)" stroke="#38bdf8" stroke-width="2"/>
+      <path d="M514 199h172M514 211h172" stroke="#38bdf8" stroke-width="3"/>
+      <g fill="#7dd3fc">
+        <circle cx="532" cy="205" r="4"/><circle cx="552" cy="205" r="4"/><circle cx="572" cy="205" r="4"/>
+        <circle cx="626" cy="205" r="4"/><circle cx="646" cy="205" r="4"/><circle cx="666" cy="205" r="4"/>
+      </g>
+      <text x="600" y="262" fill="#f1f5f9" font-size="23" font-weight="700" text-anchor="middle">SW-SERVER</text>
+      <text x="600" y="295" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">VTP SERVER</text>
+      <text x="600" y="322" fill="#94a3b8" font-size="13" text-anchor="middle">Fa0/24 vers CLIENT1 · Fa0/23 vers CLIENT2</text>
+    </g>
+    <g>
+      <rect x="830" y="170" width="306" height="174" rx="18" fill="url(#panel)" stroke="#31506f" stroke-width="2"/>
+      <path d="M898 214h170M898 226h170" stroke="#38bdf8" stroke-width="3"/>
+      <g fill="#7dd3fc">
+        <circle cx="916" cy="220" r="4"/><circle cx="936" cy="220" r="4"/><circle cx="956" cy="220" r="4"/>
+        <circle cx="1010" cy="220" r="4"/><circle cx="1030" cy="220" r="4"/><circle cx="1050" cy="220" r="4"/>
+      </g>
+      <text x="983" y="274" fill="#f1f5f9" font-size="22" font-weight="700" text-anchor="middle">SW-CLIENT2</text>
+      <text x="983" y="307" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">VTP CLIENT</text>
+      <text x="983" y="330" fill="#94a3b8" font-size="13" text-anchor="middle">Fa0/24 · trunk</text>
+    </g>
+  </g>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="64" y="382" width="506" height="134" rx="16" fill="#102c3c" stroke="#31506f"/>
+    <text x="86" y="413" fill="#94a3b8" font-size="14" font-weight="700">POSTES SUR SW-CLIENT1</text>
+    <rect x="84" y="430" width="220" height="64" rx="12" fill="#0b3854"/>
+    <text x="194" y="456" fill="#67e8f9" font-size="14" font-weight="700" text-anchor="middle">PC-ADMIN1 · VLAN 10</text>
+    <text x="194" y="480" fill="#cbd5e1" font-size="13" text-anchor="middle">192.168.10.11/24</text>
+    <rect x="326" y="430" width="220" height="64" rx="12" fill="#2a203e"/>
+    <text x="436" y="456" fill="#d8b4fe" font-size="14" font-weight="700" text-anchor="middle">PC-RA1 · VLAN 20</text>
+    <text x="436" y="480" fill="#cbd5e1" font-size="13" text-anchor="middle">192.168.20.11/24</text>
+
+    <rect x="630" y="382" width="506" height="134" rx="16" fill="#102c3c" stroke="#31506f"/>
+    <text x="652" y="413" fill="#94a3b8" font-size="14" font-weight="700">POSTES SUR SW-CLIENT2</text>
+    <rect x="650" y="430" width="220" height="64" rx="12" fill="#2e2b1d"/>
+    <text x="760" y="456" fill="#fcd34d" font-size="14" font-weight="700" text-anchor="middle">PC-RH1 · VLAN 30</text>
+    <text x="760" y="480" fill="#cbd5e1" font-size="13" text-anchor="middle">192.168.30.11/24</text>
+    <rect x="892" y="430" width="220" height="64" rx="12" fill="#0b3854"/>
+    <text x="1002" y="456" fill="#67e8f9" font-size="14" font-weight="700" text-anchor="middle">PC-ADMIN2 · VLAN 10</text>
+    <text x="1002" y="480" fill="#cbd5e1" font-size="13" text-anchor="middle">192.168.10.12/24</text>
+  </g>
+
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700">
+    <rect x="64" y="548" width="330" height="58" rx="14" fill="#102c3c" stroke="#22d3ee" stroke-opacity=".65"/>
+    <text x="84" y="573" fill="#67e8f9">VLAN 10 · ADMIN</text>
+    <text x="84" y="594" fill="#94a3b8" font-size="12">192.168.10.0/24</text>
+    <rect x="435" y="548" width="330" height="58" rx="14" fill="#2a203e" stroke="#c084fc" stroke-opacity=".65"/>
+    <text x="455" y="573" fill="#d8b4fe">VLAN 20 · RA</text>
+    <text x="455" y="594" fill="#94a3b8" font-size="12">192.168.20.0/24</text>
+    <rect x="806" y="548" width="330" height="58" rx="14" fill="#2e2b1d" stroke="#fbbf24" stroke-opacity=".65"/>
+    <text x="826" y="573" fill="#fcd34d">VLAN 30 · RH</text>
+    <text x="826" y="594" fill="#94a3b8" font-size="12">192.168.30.0/24</text>
+  </g>
+  <text x="64" y="644" fill="#64748b" font-family="Arial,sans-serif" font-size="13">Test prévu : ping entre PC-ADMIN1 et PC-ADMIN2. Le routage inter-VLAN n’est pas inclus dans ce laboratoire.</text>
+</svg>

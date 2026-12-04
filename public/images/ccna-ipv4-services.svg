@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Services IPv4 : DHCP, ACL et NAT/PAT sur deux VLAN</title>
+  <desc id="desc">Deux VLAN ADMIN et USERS sont reliés à un routeur Router-on-a-Stick qui fournit DHCP, applique une ACL et partage l'accès vers un ISP simulé avec NAT/PAT.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#071426"/>
+      <stop offset="1" stop-color="#101c38"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#162843"/>
+      <stop offset="1" stop-color="#0d1b30"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <text x="56" y="58" fill="#38bdf8" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">LAB CCNA 04 · SERVICES IPv4</text>
+  <text x="56" y="108" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="34" font-weight="700">DHCP · ACL · NAT/PAT</text>
+
+  <g stroke="#38bdf8" stroke-width="4" fill="none">
+    <path d="M296 270 H410"/>
+    <path d="M296 432 H410"/>
+    <path d="M790 350 H854"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="296" cy="270" r="6"/><circle cx="410" cy="270" r="6"/>
+    <circle cx="296" cy="432" r="6"/><circle cx="410" cy="432" r="6"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <rect x="56" y="218" width="240" height="104" rx="16" fill="url(#panel)" stroke="#22d3ee" stroke-width="2"/>
+    <text x="80" y="258" fill="#67e8f9" font-size="16" font-weight="700">VLAN 10 · ADMIN</text>
+    <text x="80" y="292" fill="#f1f5f9" font-size="19" font-weight="700">192.168.10.0/24</text>
+
+    <rect x="56" y="380" width="240" height="104" rx="16" fill="url(#panel)" stroke="#c084fc" stroke-width="2"/>
+    <text x="80" y="420" fill="#d8b4fe" font-size="16" font-weight="700">VLAN 20 · USERS</text>
+    <text x="80" y="454" fill="#f1f5f9" font-size="19" font-weight="700">192.168.20.0/24</text>
+
+    <rect x="410" y="190" width="380" height="320" rx="20" fill="url(#panel)" stroke="#38bdf8" stroke-width="2"/>
+    <text x="600" y="236" fill="#f1f5f9" font-size="23" font-weight="700" text-anchor="middle">R1 · ROUTER-ON-A-STICK</text>
+    <text x="600" y="268" fill="#94a3b8" font-size="15" text-anchor="middle">Passerelles .10.1 et .20.1</text>
+    <rect x="446" y="294" width="308" height="52" rx="12" fill="#0b3854"/>
+    <text x="600" y="326" fill="#7dd3fc" font-size="18" font-weight="700" text-anchor="middle">DHCP · pools ADMIN / USERS</text>
+    <rect x="446" y="362" width="308" height="58" rx="12" fill="#2a203e"/>
+    <text x="600" y="388" fill="#d8b4fe" font-size="16" font-weight="700" text-anchor="middle">ACL · USERS vers ADMIN refusé</text>
+    <text x="600" y="408" fill="#cbd5e1" font-size="13" text-anchor="middle">Vérifier le trafic de retour (ACL sans état)</text>
+    <rect x="446" y="436" width="308" height="48" rx="12" fill="#123329"/>
+    <text x="600" y="466" fill="#6ee7b7" font-size="17" font-weight="700" text-anchor="middle">NAT/PAT · surcharge WAN</text>
+
+    <rect x="854" y="285" width="290" height="130" rx="18" fill="url(#panel)" stroke="#34d399" stroke-width="2"/>
+    <text x="999" y="332" fill="#6ee7b7" font-size="22" font-weight="700" text-anchor="middle">G0/1 · ISP simulé</text>
+    <text x="999" y="370" fill="#f1f5f9" font-size="18" text-anchor="middle">203.0.113.2/30</text>
+    <text x="999" y="397" fill="#94a3b8" font-size="14" text-anchor="middle">Passerelle : 203.0.113.1</text>
+  </g>
+  <text x="56" y="570" fill="#94a3b8" font-family="Arial,sans-serif" font-size="15">Schéma du scénario proposé; les résultats DHCP, ACL et NAT/PAT doivent être confirmés dans le laboratoire.</text>
+  <text x="56" y="606" fill="#64748b" font-family="Arial,sans-serif" font-size="13">203.0.113.0/24 est une plage réservée à la documentation, utilisée ici pour l’ISP de simulation.</text>
+</svg>

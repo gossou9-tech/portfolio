@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Sécurité de commutateur Cisco</title>
+  <desc id="desc">Schéma conceptuel illustrant Port Security, BPDU Guard, Root Guard, DHCP Snooping et Dynamic ARP Inspection.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#101c38"/></linearGradient>
+    <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#162843"/><stop offset="1" stop-color="#0d1b30"/></linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <text x="56" y="58" fill="#38bdf8" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">SYNTHÈSE CCNA · SÉCURITÉ L2</text>
+  <text x="56" y="108" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="34" font-weight="700">Protéger les ports et les VLAN</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="410" y="190" width="380" height="124" rx="20" fill="url(#panel)" stroke="#38bdf8" stroke-width="2"/>
+    <g stroke="#7dd3fc" stroke-width="3"><path d="M464 227h270M464 239h270"/></g>
+    <g fill="#7dd3fc"><circle cx="480" cy="233" r="4"/><circle cx="500" cy="233" r="4"/><circle cx="520" cy="233" r="4"/><circle cx="680" cy="233" r="4"/><circle cx="700" cy="233" r="4"/><circle cx="720" cy="233" r="4"/></g>
+    <text x="600" y="278" fill="#f1f5f9" font-size="22" font-weight="700" text-anchor="middle">SWITCH · contrôle L2</text>
+    <path d="M600 314 V366 M600 366 H252 V411 M600 366 H948 V411" stroke="#38bdf8" stroke-width="4" fill="none"/>
+    <rect x="56" y="411" width="392" height="166" rx="18" fill="url(#panel)" stroke="#22d3ee"/>
+    <text x="252" y="452" fill="#67e8f9" font-size="19" font-weight="700" text-anchor="middle">PORTS D’ACCÈS · NON TRUSTED</text>
+    <text x="84" y="492" fill="#f1f5f9" font-size="18">Port Security · Sticky MAC</text>
+    <text x="84" y="526" fill="#f1f5f9" font-size="18">Violation · restriction / shutdown</text>
+    <text x="84" y="555" fill="#94a3b8" font-size="15">BPDU Guard · ports edge</text>
+    <rect x="752" y="411" width="392" height="166" rx="18" fill="url(#panel)" stroke="#34d399"/>
+    <text x="948" y="452" fill="#6ee7b7" font-size="19" font-weight="700" text-anchor="middle">PROTECTIONS VLAN</text>
+    <text x="780" y="492" fill="#f1f5f9" font-size="18">Root Guard · contrôler le root</text>
+    <text x="780" y="526" fill="#f1f5f9" font-size="18">DHCP Snooping · ports trusted</text>
+    <text x="780" y="555" fill="#94a3b8" font-size="15">DAI · validation des messages ARP</text>
+  </g>
+  <text x="56" y="620" fill="#94a3b8" font-family="Arial,sans-serif" font-size="15">Schéma pédagogique : les rôles et commandes exacts dépendent de la topologie du lab.</text>
+</svg>

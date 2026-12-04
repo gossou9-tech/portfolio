@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Image to Text · OCR</title>
+  <desc id="desc">Interface d’extraction de texte qui transforme une image en texte éditable avec Tesseract OCR.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#101c38"/></linearGradient>
+    <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#162843"/><stop offset="1" stop-color="#0d1b30"/></linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#background)"/>
+  <circle cx="1040" cy="92" r="220" fill="#0ea5e9" opacity=".1"/>
+  <text x="56" y="58" fill="#38bdf8" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PYTHON · TKINTER · TESSERACT</text>
+  <text x="56" y="108" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="36" font-weight="700">Image to Text · OCR</text>
+  <rect x="64" y="154" width="458" height="400" rx="20" fill="url(#panel)" stroke="#31506f" stroke-width="2"/>
+  <text x="96" y="198" fill="#94a3b8" font-family="Arial,sans-serif" font-size="15" font-weight="700">IMAGE SÉLECTIONNÉE</text>
+  <rect x="96" y="222" width="394" height="282" rx="14" fill="#e2e8f0"/>
+  <rect x="124" y="248" width="338" height="230" rx="8" fill="#f8fafc"/>
+  <text x="150" y="286" fill="#0f172a" font-family="Arial,sans-serif" font-size="19" font-weight="700">Exemple de document</text>
+  <path d="M150 312h255M150 338h285M150 364h236M150 390h264" stroke="#64748b" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <rect x="143" y="300" width="294" height="68" rx="5" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="96" y="518" width="394" height="20" rx="10" fill="#0b2038"/>
+  <text x="293" y="533" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Formats image · JPG · PNG · BMP · TIFF</text>
+
+  <path d="M548 354h88" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="m622 340 16 14-16 14" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="592" cy="354" r="31" fill="#0b2038" stroke="#31506f" stroke-width="2"/>
+  <text x="592" y="360" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">OCR</text>
+
+  <rect x="664" y="154" width="472" height="400" rx="20" fill="url(#panel)" stroke="#31506f" stroke-width="2"/>
+  <text x="696" y="198" fill="#94a3b8" font-family="Arial,sans-serif" font-size="15" font-weight="700">TEXTE EXTRAIT</text>
+  <rect x="696" y="222" width="408" height="282" rx="14" fill="#0b2038"/>
+  <text x="724" y="264" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="18" font-weight="700">Exemple de document</text>
+  <text x="724" y="306" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="16">Le texte reconnu apparaît ici</text>
+  <text x="724" y="334" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="16">et peut être copié depuis</text>
+  <text x="724" y="362" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="16">la zone de résultat.</text>
+  <rect x="724" y="400" width="112" height="30" rx="15" fill="#0e7490" opacity=".55"/>
+  <text x="780" y="420" fill="#cffafe" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">Français</text>
+  <rect x="846" y="400" width="104" height="30" rx="15" fill="#3730a3" opacity=".55"/>
+  <text x="898" y="420" fill="#e0e7ff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">English</text>
+  <rect x="696" y="518" width="408" height="20" rx="10" fill="#0b2038"/>
+  <text x="900" y="533" fill="#4ade80" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Traitement local · Pillow + Tesseract OCR</text>
+  <text x="64" y="625" fill="#64748b" font-family="Arial,sans-serif" font-size="14">Illustration conceptuelle · application de bureau Python</text>
+</svg>
