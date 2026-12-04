@@ -37,7 +37,7 @@ export default function Contact() {
               </a>
 
               <a
-                href="https://github.com/crit3591"
+                href="https://github.com/gossou9-tech"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-white/30 hover:bg-white/5 transition-all duration-300 reveal-on-scroll delay-300"
@@ -48,7 +48,7 @@ export default function Contact() {
                   </div>
                   <div className="text-left">
                     <h3 className="font-bold text-slate-900 dark:text-white">GitHub</h3>
-                    <p className="text-sm text-slate-500 group-hover:text-primary transition-colors">@crit3591</p>
+                    <p className="text-sm text-slate-500 group-hover:text-primary transition-colors">@gossou9-tech</p>
                   </div>
                 </div>
               </a>
