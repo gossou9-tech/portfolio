@@ -40,6 +40,8 @@
 
 html {
     scroll-behavior: smooth;
+    scrollbar-color: rgba(148, 163, 184, 0.24) transparent;
+    scrollbar-width: thin;
 }
 
 .glass-card {
@@ -73,12 +75,12 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: rgba(0, 163, 255, 0.2);
+    background: rgba(148, 163, 184, 0.24);
     border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: rgba(0, 163, 255, 0.4);
+    background: rgba(148, 163, 184, 0.4);
 }
 
 /* Skills Progress Bars */

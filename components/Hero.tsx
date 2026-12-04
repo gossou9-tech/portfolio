@@ -53,8 +53,8 @@ export default function Hero() {
             </a>
             <a
               className="px-8 py-4 border border-slate-300 dark:border-slate-700 hover:border-primary dark:hover:border-primary text-slate-700 dark:text-slate-300 rounded-full font-bold transition-all duration-300 flex items-center justify-center gap-2 bg-transparent"
-              href="/CV.pdf"
-              download="CV.pdf"
+              href="/CV_Godson_ZINSOU.pdf"
+              download="CV_Godson_ZINSOU.pdf"
             >
               Télécharger CV
               <Icon name="download" className="text-xl" />
